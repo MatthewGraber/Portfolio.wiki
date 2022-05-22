@@ -12,3 +12,4 @@ This was my first year working on a FRC team. The previous programmer left befor
 
 ### 2020 - FIRST Robotics Competition team 1555
 This year I finally had a grasp on what I was doing going into the year, but I also needed to train two new team members on the coding and electrical side of the robot. We kept our work on a [github page](https://github.com/FRC1555/2020BuildSeason) with my contributions are listed under FRC1555.
+![image](https://user-images.githubusercontent.com/79234130/169708551-ed764e35-12d4-48f0-9150-5c8c4580fe3d.png)
