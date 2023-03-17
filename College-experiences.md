@@ -2,6 +2,7 @@
 
 ### Tic-Tac-Toe AI
 Two different versions of an AI that plays Tic-Tac-Toe. I wrote this as part of the midterm for the AI class I took my sophomore year. You can find the code [here](https://github.com/MatthewGraber/Portfolio/tree/main/AI).
+
 ![image](https://user-images.githubusercontent.com/79234130/169709014-7bdb2eed-e92c-4167-a965-27e070091743.png)
 
 ### Pong on a microcontroller
