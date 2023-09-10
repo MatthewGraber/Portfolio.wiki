@@ -1,5 +1,11 @@
 # College experiences
 
+### Space Invaders in Unity
+Myself and two other students built a Legend-of-Zelda themed Space Invaders game for our Software Patterns and Teams class. All of the source code and the final build are in [this repository](https://github.com/MatthewGraber/Space-Invader)
+
+![image](https://github.com/MatthewGraber/Portfolio/assets/79234130/f9c62d4b-ff07-4ec3-abfd-734745bf996c)
+
+
 ### Tic-Tac-Toe AI
 Two different versions of an AI that plays Tic-Tac-Toe. I wrote this as part of the midterm for the AI class I took my sophomore year. You can find the code [here](https://github.com/MatthewGraber/Portfolio/tree/main/AI).
 
